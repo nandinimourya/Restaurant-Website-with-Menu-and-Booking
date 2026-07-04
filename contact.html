@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Table — Ember & Salt</title>
+<meta name="description" content="Reserve a table at Ember & Salt, or get in touch with questions about hours, parties, and private events.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="wordmark">Ember <span>&amp;</span> Salt</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu ▾</button>
+    <nav id="primary-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" class="book-link" aria-current="page">Book a Table</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="menu-hero container">
+    <p class="eyebrow">Reservations</p>
+    <h1>Book a table</h1>
+    <p class="lede">Tables of six or fewer can be booked below. Larger parties and private hearth-side dinners should call directly.</p>
+  </section>
+
+  <img class="ember-line container" src="images/ember-line.svg" alt="">
+
+  <section class="section container">
+    <div class="contact-grid">
+
+      <div>
+        <div class="info-block">
+          <h4>Address</h4>
+          <p>412 Kiln Street<br>Riverside District</p>
+        </div>
+        <div class="info-block">
+          <h4>Hours</h4>
+          <p>Kitchen: Tue – Sun, 5:00pm – 10:30pm<br>Bar: Tue – Sun, 5:00pm – 11:30pm<br>Closed Mondays</p>
+        </div>
+        <div class="info-block">
+          <h4>Phone &amp; email</h4>
+          <p>(555) 214-0199<br>host@emberandsalt.example</p>
+        </div>
+        <div class="info-block">
+          <h4>Large parties</h4>
+          <p>For groups of 7 or more, or private hearth-side dinners, please call — the online form only covers tables of six or fewer.</p>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Map showing Ember & Salt at 412 Kiln Street"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-73.99%2C40.72%2C-73.97%2C40.74&layer=mapnik"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <form id="booking-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="field-error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+              <p class="field-error" id="phone-error"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="field-error" id="email-error"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required>
+              <p class="field-error" id="date-error"></p>
+            </div>
+            <div class="field">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="17:00">5:00 pm</option>
+                <option value="17:30">5:30 pm</option>
+                <option value="18:00">6:00 pm</option>
+                <option value="18:30">6:30 pm</option>
+                <option value="19:00">7:00 pm</option>
+                <option value="19:30">7:30 pm</option>
+                <option value="20:00">8:00 pm</option>
+                <option value="20:30">8:30 pm</option>
+                <option value="21:00">9:00 pm</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="guests">Party size (1–20)</label>
+            <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+            <p class="field-error" id="guests-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Notes (allergies, occasions, seating preference)</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-solid">Request reservation</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer container">
+  <div class="footer-grid">
+    <div>
+      <h4>Ember &amp; Salt</h4>
+      <p>412 Kiln Street, Riverside District. A wood-fired kitchen with one heat source and no shortcuts.</p>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Book a table</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>(555) 214-0199</li>
+        <li>host@emberandsalt.example</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ember &amp; Salt</span>
+    <span>Student project — Web Development Minor</span>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script src="js/contact-form.js"></script>
+</body>
+</html>
